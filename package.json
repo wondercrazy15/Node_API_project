@@ -5,7 +5,7 @@
   "main": "server.js",
   "scripts": {
     "test": "npm test",
-    "dev": "nodemon server.js"
+    "dev": "node init && nodemon server.js"
   },
   "author": "",
   "license": "ISC",
